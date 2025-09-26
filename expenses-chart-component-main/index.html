@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Expenses chart component</title>
+  <link rel="stylesheet" href="./index.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+  <div class="main__wrapper">
+    <header class="header">
+      <div class="wrapper">
+        <div class="balance__container">
+          <p class="balance__title"> My balance</p>
+          <span class="balance__amount">$921.48</span>
+        </div>
+        <div class="logo">
+            <img src="./images/logo.svg" alt="logo" class="logo__img" width="50" height="50">
+        </div>
+      </div>
+    </header>
+    <div class="main__content">
+      <div>
+        <h1 class="spend__title">Spending - Last 7 days</h1>
+        <div class="bar-chart">
+          <!--Insert your bar chart dynamically here-->
+          
+          <canvas id="myChart"></canvas>
+        
+        </div>
+        <div class="total_per_month">
+          <div class="thisMonth__container">
+            <p class="thisMonth">Total this month</p>
+            <p class="month__amount"> $478.33</p>
+          </div>
+          <div class="increment__lastMonth">
+            <span class="increment__percent">+2.4%</span>
+            <p class="fromLast">from last month</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./index.js"></script>
+</body>
+</html>
