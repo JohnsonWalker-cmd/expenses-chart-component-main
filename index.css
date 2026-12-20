@@ -1,3 +1,8 @@
+:root {
+  --color-dark-brown: hsl(25, 47%, 15%);
+  --color-medium-brown: hsl(28, 10%, 53%);
+}
+
 *{
   box-sizing: border-box;
   margin: 0;
@@ -57,7 +62,7 @@ body{
   width: 100%;
 }
 .spend__title{
-  color: hsl(25, 47%, 15%);
+  color: var(--color-dark-brown);
   font-size: 1.4rem;
 }
 .total_per_month{
@@ -66,21 +71,21 @@ body{
   align-items: center;
 }
 .thisMonth{
-  color: hsl(28, 10%, 53%);
+  color: var(--color-medium-brown);
   font-size: 0.8rem;
 }
 .month__amount{
-  color: hsl(25, 47%, 15%);
+  color: var(--color-dark-brown);
   font-size: 2rem;
   font-weight: 600;
 }
 .increment__percent{
   font-size: 0.8rem;
-  color: hsl(25, 47%, 15%);
+  color: var(--color-dark-brown);
   font-weight: 600;
 }
 .fromLast{
-  color: hsl(28, 10%, 53%);
+  color: var(--color-medium-brown);
   font-size: 0.8rem;
   font-weight: 500;
 }
